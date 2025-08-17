@@ -1,0 +1,12 @@
+[submodule "TMLPE-SDL2DroidSharp-Java"]
+	path = TMLPE-SDL2DroidSharp-Java
+	url = https://github.com/LaoSparrow/TMLPE-SDL2DroidSharp-Java.git
+[submodule "TMLPE-SDL2"]
+	path = TMLPE-SDL2
+	url = https://github.com/LaoSparrow/TMLPE-SDL2.git
+[submodule "FNA3D"]
+	path = FNA3D
+	url = https://github.com/FNA-XNA/FNA3D.git
+[submodule "FAudio"]
+	path = FAudio
+	url = https://github.com/FNA-XNA/FAudio.git
